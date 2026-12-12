@@ -10,7 +10,13 @@ The cache memory from the CPU is very fast but also expensive and limited in siz
 
 In a security context DRAM is a major interest, because it usually will store important information, leaking it's contents can result confidential information disclosure and altering the memory content can impact on the flow of operations the computer will make, giving improper access to system features. One such case is the rowhammer attack in which continually accessing a row in the memory can cause a neighbour to flip it's bit (SEABORN; DULLIEN, 2015), therefore understanding DRAM and it's features and characteristics is crucial on cybersecurity.
 
+## Storage
+
+Volatile memory requires constant electrical availability to keep its values coherent; however, this is an impossible scenário to maintain in everyday systems; hence, we need a more persistent type of memory. Persistent memory comes mainly in two types so far: the Solid State Drive (SSD) and the Hard Disk Drive (HDD); the SSD uses MOSFET transistors to keep a cell charged without a continuous power source (ELECTROBOOM, 2024), if certain conditions are met. The HDD works by using a laterally moving arm to imprint small polarity changes on a rotating magnetic disk. Between the two of them, the HDD is much cheaper to create and generally takes up more space; however, the SSD is much faster since it has no moving parts and it has been taking more and more space in the market as a primary storage solution (ref: FRANCHITTI, 2024), which is not to say that the HDD is useless; archive storage still benefits from the HDD properties since it does not require frequent access and it can be batch loaded. In a security context, understanding what type of storage, size, and what type of file system is configured is crucial.
+
 ## References
 FRANCHITTI, Jean-Claude. 5.1 Computer Systems Organization. In: FRANCHITTI, Jean-Claude. Introduction to Computer Science. Houston: OpenStax, 2024. Disponível em: https://openstax.org/books/introduction-computer-science/pages/5-1-computer-systems-organization. Acesso em: 26 nov. 2026.
 
 SEABORN, Mark; DULLIEN, Thomas. Exploiting the DRAM rowhammer bug to gain kernel privileges. Project Zero, 9 mar. 2015. Disponível em: https://projectzero.google/2015/03/exploiting-dram-rowhammer-bug-to-gain.html. Acesso em: 8 dez. 2026.
+
+ELECTROBOOM. This CHIP Changed the WORLD! MOSFET (ElectroBOOM101 - 012). [Vídeo]. YouTube, 18 out. 2024. Disponível em: https://www.youtube.com/watch?v=lyfx8CL7AkI. Acesso em: 12 dez. 2026.
