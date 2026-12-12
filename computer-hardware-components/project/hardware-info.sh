@@ -63,3 +63,16 @@ else
     fi
 fi
 ###########################################################################################
+echo ""
+###########################################################################################
+# Script to display Disk Partition information
+###########################################################################################
+
+if command -V lsblk > /dev/null 2>&1; then
+    echo "Displaying Disk Information:"
+    lsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS
+else
+    echo "lsblk command is not available. Please install the util-linux package"
+fi
+
+###########################################################################################
